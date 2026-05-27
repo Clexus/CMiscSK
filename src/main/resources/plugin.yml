@@ -1,0 +1,13 @@
+name: CMisc
+version: '1.0'
+main: cn.clexus.cMisc.CMisc
+api-version: '1.21'
+depend:
+  - MMOItems
+  - MythicLib
+  - MMOCore
+  - DrcomoVEX
+  - MythicMobs
+  - JWAbnormalEffects
+  - MythicMobsAddon
+  - DrcomoAttributeBinder
