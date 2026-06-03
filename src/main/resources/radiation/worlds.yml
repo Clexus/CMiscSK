@@ -1,1 +1,3 @@
-ckjy: 20
+ckjy:
+  radiation: 20
+  gravity: -0.06
